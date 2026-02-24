@@ -1,0 +1,242 @@
+.schedule {
+    padding: var(--spacing-3xl) 0;
+    background: var(--color-gray-light);
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--spacing-2xl);
+    margin-bottom: var(--spacing-xl);
+}
+
+.infoCard {
+    background: var(--color-primary);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    color: var(--color-white);
+    text-align: center;
+}
+
+.infoIcon {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.infoCard h3 {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-md);
+    font-family: var(--font-heading);
+}
+
+.infoCard p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    opacity: 0.9;
+    margin-bottom: var(--spacing-lg);
+}
+
+.contactInfo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contactItem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    font-size: 0.95rem;
+}
+
+.contactIcon {
+    font-size: 1.2rem;
+}
+
+.scheduleTable {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.tableHeader {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    background: var(--color-primary);
+    color: var(--color-white);
+    padding: var(--spacing-md) var(--spacing-lg);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.tableRow {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-bottom: 1px solid var(--color-border);
+    transition: all 0.3s ease;
+}
+
+.tableRow:last-child {
+    border-bottom: none;
+}
+
+.tableRow:hover {
+    background: var(--color-gray-light);
+}
+
+.tableRow.closed {
+    opacity: 0.5;
+}
+
+.tableRow.appointment {
+    background: rgba(201, 162, 39, 0.05);
+}
+
+.day {
+    font-weight: 500;
+    color: var(--color-primary);
+}
+
+.time {
+    color: var(--color-gray);
+    font-size: 0.95rem;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-xl);
+    flex-wrap: wrap;
+}
+
+.legendItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.9rem;
+    color: var(--color-gray);
+}
+
+.legendDot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.legendDot.open {
+    background: #22c55e;
+}
+
+.legendDot.appointment {
+    background: var(--color-secondary);
+}
+
+.legendDot.closed {
+    background: #ef4444;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .content {
+        grid-template-columns: 1fr 1.5fr;
+        gap: var(--spacing-xl);
+    }
+
+    .infoCard {
+        padding: var(--spacing-lg);
+    }
+
+    .infoIcon {
+        font-size: 2.5rem;
+    }
+
+    .infoCard h3 {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .infoCard {
+        padding: var(--spacing-lg);
+    }
+
+    .infoIcon {
+        font-size: 2rem;
+    }
+
+    .infoCard h3 {
+        font-size: 1.15rem;
+    }
+
+    .infoCard p {
+        font-size: 0.9rem;
+    }
+
+    .contactItem {
+        font-size: 0.9rem;
+    }
+
+    .tableHeader,
+    .tableRow {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: 0.85rem;
+    }
+
+    .tableHeader span:not(:first-child),
+    .tableRow .time {
+        text-align: center;
+    }
+
+    .day {
+        font-size: 0.85rem;
+    }
+
+    .time {
+        font-size: 0.85rem;
+    }
+
+    .legend {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .tableHeader,
+    .tableRow {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        font-size: 0.75rem;
+        padding: var(--spacing-xs) var(--spacing-sm);
+    }
+
+    .tableHeader {
+        font-size: 0.7rem;
+    }
+
+    .day {
+        font-size: 0.8rem;
+    }
+
+    .infoCard h3 {
+        font-size: 1rem;
+    }
+
+    .infoCard p {
+        font-size: 0.85rem;
+    }
+}
+

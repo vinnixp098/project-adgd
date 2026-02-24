@@ -1,0 +1,130 @@
+.courses {
+    padding: var(--spacing-3xl) 0;
+    background: var(--color-gray-light);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.card {
+    background: var(--color-white);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border-top: 4px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-top-color: var(--color-secondary);
+}
+
+.cardIcon {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.courseTitle {
+    font-size: 1.1rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-sm);
+    font-family: var(--font-heading);
+    line-height: 1.4;
+}
+
+.institution {
+    color: var(--color-gray);
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.5;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    padding-top: var(--spacing-sm);
+    border-top: 1px solid var(--color-border);
+}
+
+.year {
+    color: var(--color-secondary);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.hours {
+    color: var(--color-gray);
+    font-size: 0.85rem;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+
+    .card {
+        padding: var(--spacing-md);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-sm);
+    }
+
+    .card {
+        padding: var(--spacing-md);
+    }
+
+    .cardIcon {
+        font-size: 2rem;
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .courseTitle {
+        font-size: 1rem;
+    }
+
+    .institution {
+        font-size: 0.85rem;
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .meta {
+        padding-top: var(--spacing-xs);
+    }
+
+    .year,
+    .hours {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: var(--spacing-md);
+    }
+}
+
+@media (max-width: 480px) {
+    .cardIcon {
+        font-size: 1.75rem;
+    }
+
+    .courseTitle {
+        font-size: 0.95rem;
+    }
+}
+
